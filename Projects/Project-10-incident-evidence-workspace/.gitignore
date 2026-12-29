@@ -1,0 +1,35 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+terraform.tfvars
+crash.log
+
+# Credentials and private keys
+*.pem
+*.key
+*.crt
+.env
+.env.*
+.aws/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and operating system
+*.log
+.DS_Store
+
+# Ansible local inventory
+ansible/inventory/hosts.ini
+
+# Private evidence
+evidence/*
+!evidence/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
